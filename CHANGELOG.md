@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 — 2026-07-16
+
+- Manifest-based self-updater (Disembark pattern): update checks against `manifest.json` on the repo's main branch, installs the release zip from GitHub.
+
 ## 1.0.0 — 2026-07-16
 
 - Initial release.
